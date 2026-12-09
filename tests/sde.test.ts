@@ -5,6 +5,7 @@ test.each<[string, number, number, number[], Kind]>([
   ["Rifter", 6, 25, [5779], "hull"],
   ["Astrahus", 65, 1657, [6565], "hull"],
   ["Small Secure Container", 2, 340, [649], "container"],
+  ["Small Mobile Siphon Unit", 22, 1247, [], "container"],
   ["Hecate Sharpshooter Mode", 7, 1306, [6010], "mode"],
   ["Tengu Defensive - Covert Reconfiguration", 32, 954, [896], "sub"],
   ["200mm AutoCannon II", 7, 55, [16, 12, 34], "high"],

@@ -147,7 +147,8 @@ const entry: Entry = { type, location: esi.location(flag) ?? "cargo", slot: esi.
 A flag that is not inside a ship, like `Hangar`, gives `undefined`; the
 example puts those items in the cargo hold.
 
-Only a ship, structure or container can be a fit's hull. Check that
+Only a ship, structure or container (which includes a deployable, like a
+Mobile Depot) can be a fit's hull. Check that
 `catalog.typeById(typeId)` gives a type, and that `canBeHull(type.kind)` is true,
 before you use it as one.
 
@@ -157,7 +158,7 @@ The test cases live in [esf-format](https://github.com/EVEShipFit/esf-format).
 You need Node.js 22.18 or later, and [uv](https://docs.astral.sh/uv/):
 
 ```
-git clone --branch v1.0 https://github.com/EVEShipFit/esf-format
+git clone --branch v1.3 https://github.com/EVEShipFit/esf-format
 npm ci
 uv run --project esf-format/tools esf-test -- node tests/program.ts
 npm run lint
