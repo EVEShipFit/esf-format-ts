@@ -11,6 +11,7 @@ const CATEGORY_KINDS = new Map<number, Kind>([
   [87, "fighter"],
   [8, "charge"],
   [20, "implant"],
+  [22, "container"],
 ]);
 const CATEGORY_MODULES = new Set([7, 66]);
 

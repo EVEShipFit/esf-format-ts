@@ -9,9 +9,10 @@ import { decimal } from "./number.ts";
  * `sde.kind` works this out from the SDE for you.
  *
  * - `"hull"`: a ship or a structure. SDE category `Ship` (6) or `Structure` (65).
- * - `"container"`: a container that can carry another fit, like a Small Secure Container.
- *   SDE group `Cargo Container` (12), `Secure Cargo Container` (340),
- *   `Audit Log Secure Container` (448) or `Freight Container` (649).
+ * - `"container"`: a container that can carry another fit, like a Small Secure Container
+ *   or a Mobile Siphon Unit. SDE group `Cargo Container` (12), `Secure Cargo Container` (340),
+ *   `Audit Log Secure Container` (448) or `Freight Container` (649),
+ *   or SDE category `Deployable` (22).
  * - `"mode"`: a tactical mode, like the Hecate's Sharpshooter Mode. SDE group `Ship Modifiers` (1306).
  * - `"sub"`: a subsystem, like on a Tengu. SDE category `Subsystem` (32).
  * - `"high"`: a high slot module, like a gun. SDE category `Module` (7) or `Structure Module` (66),
